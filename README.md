@@ -39,8 +39,6 @@ This project strictly adheres to sound OOP design principles:
 4. To run the GUI: Open `EvChargingGUI.java` and run the `main` method.
 5. To run the tests: Execute `mvn test` in the terminal or use the Test Runner in your IDE.
 
-##  Author
-* **[Mayssa Tekaya]** - *TBS Student*
 
 ##  License
 This project is for educational purposes as part of the OOP curriculum.
