@@ -1,0 +1,14 @@
+C:\OOP Project\ev-charging-system\src\main\java\com\evcharging\enums\PortStatus.java
+C:\OOP Project\ev-charging-system\src\main\java\com\evcharging\enums\ReservationStatus.java
+C:\OOP Project\ev-charging-system\src\main\java\com\evcharging\Main.java
+C:\OOP Project\ev-charging-system\src\main\java\com\evcharging\model\ChargingManager.java
+C:\OOP Project\ev-charging-system\src\main\java\com\evcharging\model\ChargingPort.java
+C:\OOP Project\ev-charging-system\src\main\java\com\evcharging\model\ChargingSession.java
+C:\OOP Project\ev-charging-system\src\main\java\com\evcharging\model\ChargingStation.java
+C:\OOP Project\ev-charging-system\src\main\java\com\evcharging\model\ElectricVehicle.java
+C:\OOP Project\ev-charging-system\src\main\java\com\evcharging\model\Reservation.java
+C:\OOP Project\ev-charging-system\src\main\java\com\evcharging\model\Vehicle.java
+C:\OOP Project\ev-charging-system\src\main\java\com\evcharging\report\UtilizationReport.java
+C:\OOP Project\ev-charging-system\src\main\java\com\evcharging\strategy\ChargingStrategy.java
+C:\OOP Project\ev-charging-system\src\main\java\com\evcharging\strategy\FirstComeFirstServedStrategy.java
+C:\OOP Project\ev-charging-system\src\main\java\com\evcharging\strategy\PriorityBasedStrategy.java

@@ -1,0 +1,14 @@
+com\evcharging\strategy\ChargingStrategy.class
+com\evcharging\model\ChargingStation.class
+com\evcharging\model\Vehicle.class
+com\evcharging\enums\ReservationStatus.class
+com\evcharging\model\ChargingSession.class
+com\evcharging\strategy\FirstComeFirstServedStrategy.class
+com\evcharging\model\ChargingPort.class
+com\evcharging\model\Reservation.class
+com\evcharging\model\ChargingManager.class
+com\evcharging\report\UtilizationReport.class
+com\evcharging\model\ElectricVehicle.class
+com\evcharging\enums\PortStatus.class
+com\evcharging\Main.class
+com\evcharging\strategy\PriorityBasedStrategy.class
